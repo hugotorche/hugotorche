@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
   var el = document.querySelector(".typed");
-  var text = "Hugo Torché";
+  var text = "data and analytics, cosmetics · vaud, switzerland · kedge, cbs · french, english, spanish, portuguese";
   var cursor = document.createElement("span");
   cursor.className = "typed-cursor";
   cursor.setAttribute("aria-hidden", "true");
@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (i >= text.length) return;
     el.appendChild(document.createTextNode(text.charAt(i)));
     i += 1;
-    setTimeout(typeNext, 48);
+    setTimeout(typeNext, 16);
   };
   setTimeout(typeNext, 180);
 });
