@@ -1,20 +1,33 @@
+:root {
+  --ink: #001a5c;
+  --seal: #0028a5;
+  --seal-soft: #e7eef9;
+  --desk: #f4f6f8;
+  --line: #e2e5ea;
+  --muted: #5c6570;
+  --radish: #e01f33;
+  --shadow: rgba(0, 26, 92, 0.12);
+}
+
 body {
   height: auto;
   min-height: 100vh;
+  margin: 0;
   font-family: 'Inter', sans-serif;
-  background-color: #fff;
+  background: var(--desk);
+  color: var(--ink);
 }
 
 .vitrine {
-  max-width: 1080px;
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 56px 28px 80px;
+  padding: 64px 28px 88px;
 }
 
 .hero {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 36px;
 }
 
 .wrapper {
@@ -28,90 +41,31 @@ body {
 }
 
 .top-text p {
+  margin: 0;
   font-size: 80px;
-  font-family: 'Inter', sans-serif;
   font-weight: 800;
-  padding-bottom: 15px;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  padding-bottom: 8px;
 }
 
 .social-icons {
   display: flex;
   align-items: center;
-  margin-top: 8px;
+  gap: 4px;
+  margin-top: 18px;
 }
 
-.links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  margin-top: 56px;
+.title-logo {
+  height: 22px;
+  width: 22px;
+  margin: 0 10px 0 0;
+  opacity: 0.72;
 }
 
-.link-card {
-  display: flex;
-  flex-direction: column;
-  width: 300px;
-  min-height: 168px;
-  padding: 22px 22px 18px;
-  background: #fff;
-  border-radius: 8px;
-  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.18);
-  border-top: 8px solid rgba(35, 105, 47, 0.9);
-  text-decoration: none;
-  color: inherit;
-}
-
-.link-card:hover {
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
-}
-
-.link-card-name {
-  font-size: 1.2rem;
-  font-weight: 300;
-  color: #212121;
-}
-
-.link-card-short {
-  margin-top: 10px;
-  color: #555;
-  font-weight: 400;
-  line-height: 1.45;
-  flex: 1;
-}
-
-.link-card-go {
-  margin-top: 16px;
-  color: #7699C2;
-  font-weight: 500;
-}
-
-.fixed-wrapper {
-    /*position: fixed;*/
-    right: 50%;
-    top: calc(50% - 135px);
-}
-
-ul li a {
-  color: #808080;
-}
-
-.text-title {
-  margin:0px;
-}
-
-.title-logo{
-    height:24px;
-    width:24px;
-    margin: 0px 12px 0px 2px;
-    opacity: 0.4;
-    filter: alpha(opacity=40);
-    text-decoration:none;
-}
-
-.title-logo:hover{
-    opacity: 0.8;
-    filter: alpha(opacity=80);
-    text-decoration:none;
+.title-logo:hover {
+  opacity: 1;
 }
 
 .mobile-view {
@@ -119,11 +73,210 @@ ul li a {
 }
 
 .desktop-view {
-    display: block;
+  display: block;
 }
 
-.text-content {
-  margin:20px 0px 20px 0px;
+.links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 64px;
+}
+
+.project-card {
+  position: relative;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px var(--shadow);
+}
+
+.project-hit {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+
+.project-hit img {
+  display: block;
+  height: 188px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  object-fit: cover;
+  background: var(--seal-soft);
+}
+
+.project-face {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 18px 0;
+}
+
+.project-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.project-more {
+  flex-shrink: 0;
+  color: var(--seal);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.project-reveal {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 22px 20px 20px;
+  background: #fff;
+  transform: translateY(104%);
+  transition: transform 0.28s ease;
+}
+
+.project-card.is-open .project-reveal {
+  transform: translateY(0);
+}
+
+.project-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--seal-soft);
+  color: var(--ink);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.project-reveal .project-name {
+  padding-right: 36px;
+}
+
+.project-short {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.project-go {
+  margin-top: auto;
+  align-self: flex-start;
+  color: #fff;
+  background: var(--seal);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+.project-go:hover {
+  background: var(--ink);
+}
+
+#terminal .terminal {
+  position: relative;
+  background: #fff;
+  width: 100%;
+  height: 280px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 28px var(--shadow);
+  margin: 0;
+  overflow: hidden;
+}
+
+#terminal .terminal .window-title {
+  background: var(--seal);
+  width: 100%;
+  height: 38px;
+  box-sizing: border-box;
+  text-align: center;
+  padding: 8px 12px 0;
+}
+
+#terminal .terminal .window-title .win-buttons {
+  position: relative;
+  width: 54px;
+  float: left;
+  margin: 0;
+}
+
+#terminal .terminal .window-title .button {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border: 0;
+  border-radius: 100px;
+  margin: 4px 4px 0 0;
+}
+
+#terminal .terminal .window-title #close { background: var(--radish); }
+#terminal .terminal .window-title #min { background: rgba(255, 255, 255, 0.45); }
+#terminal .terminal .window-title #max { background: #fff; }
+
+#terminal .terminal .title {
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  font-size: 13px;
+}
+
+#terminal .message {
+  position: relative;
+  color: var(--ink);
+  font-family: "Source Code Pro", ui-monospace, monospace;
+  width: 92%;
+  margin: 0 auto;
+  padding: 16px 0 0;
+  overflow-wrap: anywhere;
+}
+
+#terminal .message span,
+#terminal .typed {
+  font-size: 90%;
+  font-weight: 400;
+  line-height: 1.55;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#terminal .terminal .sub {
+  color: var(--seal);
+  font-weight: 600;
+}
+
+#terminal .terminal .macro {
+  color: var(--ink);
+}
+
+#terminal .message form input {
+  background: transparent;
+  border: none;
+  outline: none;
+  caret-color: var(--seal);
+  color: var(--ink);
 }
 
 @media only screen and (max-width: 1094px) {
@@ -140,160 +293,29 @@ ul li a {
     display: none;
   }
   .top-text,
-  .social-icons,
-  .links {
+  .social-icons {
     align-items: center;
-    justify-content: center;
-  }
-  .top-text {
     text-align: center;
   }
-  .social-icons,
-  .links {
-    display: flex;
-  }
-  #terminal {
-    width: 100%;
+  .social-icons {
+    justify-content: center;
   }
   .top-text p {
-    font-size: 70px;
+    font-size: 64px;
+  }
+  .links {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
 @media only screen and (max-width: 600px) {
-  #terminal .terminal .window-title .win-buttons{
-    width: 60px;
-  }
-  #terminal .terminal {
-    height: 400px;
+  .vitrine {
+    padding: 36px 18px 64px;
   }
   .top-text p {
     font-size: 40px;
   }
-  .link-card {
-    width: 100%;
+  #terminal .terminal {
+    height: 300px;
   }
 }
-
-#terminal #terminal-container .overlay {
-  position: absolute;
-  background-color: #FFF;
-  width: 100%;
-  height: 100%;
-  top: 0;
-  opacity: 0.3;
-}
-#terminal .terminal {
-  position: relative;
-  background: rgba(252, 252, 240, 1);
-  width: 100%;
-  height: 320px;
-  border-radius: 8px;
-  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
-  margin: auto;
-}
-#terminal .terminal .window-title {
-  background: rgba(35, 105, 47, 0.9);
-  width: calc(100% - 0px);
-  height: 10%;
-  text-align: center;
-  border-top-left-radius: 8px;
-  border-top-right-radius: 8px;
-  padding: 1px 9px;
-}
-#terminal .terminal .window-title .win-buttons {
-  position: relative;
-  width: 15%;
-  left: -11px;
-  float: left;
-  margin: 0;
-}
-#terminal .terminal .window-title .button {
-  display: inline-block;
-  text-align: center;
-  width: 10px;
-  height: 10px;
-  border: 0.5px solid;
-  border-radius: 100px;
-  vertical-align: middle;
-  margin: 3px 2px 3px 0;
-}
-#terminal .terminal .window-title #close {
-  background: #e25544;
-  border-color: #d84b3a;
-}
-#terminal .terminal .window-title #min {
-  background: #f5b640;
-  border-color: #e0a12b;
-}
-#terminal .terminal .window-title #max {
-  background: #7cb058;
-  border-color: #6fa44b;
-}
-#terminal .terminal .title {
-  position: relative;
-  display: inline-block;
-  color: rgba(255, 255, 255, 0.8);
-  font-weight: 400;
-  letter-spacing: 0.06em;
-  text-align: center;
-  vertical-align: middle;
-  top: 0.5px;
-  left: -43px;
-}
-#terminal .terminal .prompt {
-  font-size: 98%;
-}
-#terminal .terminal .sub {
-  color: rgba(6, 56, 143, 1);
-  letter-spacing: 0.002em;
-  padding-right: 3px;
-}
-#terminal .terminal .macro {
-  color: rgba(26, 33, 38, 1);
-  padding-right: 2px;
-}
-#terminal .terminal .caret {
-  color: #50cd70;
-}
-#terminal .message {
-  position: relative;
-  color: rgba(35, 105, 47, 1);
-  font-family: "Source Code Pro", monospace;
-  width: 95%;
-  margin: auto;
-  padding: 1.5vh 0 0;
-  z-index: 999;
-}
-#terminal .message span {
-  font-size: 90%;
-  font-weight: 300;
-  line-height: 1.5;
-  letter-spacing: 0.045em;
-  margin-bottom: 1em;
-}
-#terminal .message span a {
-  font-family: "Source Code Pro", monospace;
-  border-bottom: 1px dotted rgba(255, 255, 255, 0.75);
-}
-#terminal .message form input {
-  background: transparent;
-  border: none;
-  outline: none;
-  caret-color: #50cd70;
-}
-#terminal .message form input:focus {
-  color: rgba(255, 255, 255, 0.75);
-}
-#terminal .message .typed-cursor {
-  color: rgba(255, 255, 255, 0.9);
-}
-#terminal a {
-  color: rgba(255, 255, 255, 0.7);
-  text-decoration: none;
-}
-#terminal a:hover {
-  color: rgba(255, 255, 255, 0.9);
-  border-bottom: 1px dotted rgba(255, 255, 255, 0.9);
-}
-

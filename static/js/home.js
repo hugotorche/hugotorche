@@ -6,7 +6,8 @@ $(function() {
       "' work: data and analytics, cosmetics<br/> ^100" +
       "' place: vaud, switzerland<br/> ^100" +
       "' education: kedge, cbs<br/> ^100" +
-      "' languages: french, english, spanish, portuguese<br/> ^100"
+      "' languages: french, english<br/> ^80" +
+      "' spanish, portuguese<br/> ^100"
     ],
     showCursor: true,
     cursorChar: '_',
@@ -23,5 +24,16 @@ $(function() {
     onStringTyped: function(pos, self) {$('.message form').show();},
   });
   $('.message form').hide()
+});
+
+document.addEventListener("click", function (event) {
+  var hit = event.target.closest(".project-hit");
+  var close = event.target.closest(".project-close");
+  if (!hit && !close) return;
+  var card = event.target.closest(".project-card");
+  var open = !card.classList.contains("is-open");
+  if (close) open = false;
+  card.classList.toggle("is-open", open);
+  card.querySelector(".project-hit").setAttribute("aria-expanded", open ? "true" : "false");
 });
 

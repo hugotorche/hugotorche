@@ -14,16 +14,22 @@ LINKS = [
         'name': 'Log Pose',
         'short': 'A map of the places lived along the way.',
         'href': 'https://log-pose.fly.dev',
+        'image': 'images/cards/log-pose.jpg',
+        'focus': 'center 42%',
     },
     {
         'name': 'Radikan',
-        'short': 'Kanji and radicals, a little at a time.',
+        'short': 'The most common kanji radicals, by level.',
         'href': 'https://radikan.com',
+        'image': 'images/cards/radikan.jpg',
+        'focus': 'center 22%',
     },
     {
         'name': 'Rails Veast',
-        'short': 'A map of points, with accounts.',
+        'short': 'A small Rails app for keeping points on a map.',
         'href': 'https://rails-veast.fly.dev',
+        'image': 'images/cards/rails-veast.jpg',
+        'focus': 'center 46%',
     },
 ]
 
