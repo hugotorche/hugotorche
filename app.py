@@ -15,7 +15,7 @@ LINKS = [
         'short': 'A watercolor map of the places lived along the way. The route, the stops, and how long the journey has been sit beside it. Five countries and ten years so far, and the next point still ahead.',
         'href': 'https://log-pose.fly.dev',
         'image': 'images/cards/log-pose.jpg',
-        'focus': 'right center',
+        'focus': 'center',
     },
     {
         'name': 'Radikan',
