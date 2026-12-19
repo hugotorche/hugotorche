@@ -3,14 +3,10 @@ $(function() {
   $(".typed").typed({
     strings: [
       "<br/>" +
-      "' skills: data science, finance, information systems<br/> ^100" +
-      "' education: copenhagenbs, kedgebs, yale, openclassroom<br/> ^100" +
-      "' references: ibm, chanel, acom audit, chimitec<br/> ^100" +
-      "' languages: french, english, spanish, portuguese <br/>" +
-      "' software: microsoft package, sap, jupyter, sublime text, postgres <br/>" +
-      "' hobbies: tennis, mountains, running, juggling, reading<br/> ^300" +
-      "' status: academic exchange abroad<br/> ^100"/*
-      "><span class='caret'>$</span> <a href='/timeline'>timeline</a> <a href='http://www.github.com/crearo/'>github</a> <a href='http://in.linkedin.com/in/bhardwajrish/'>linkedin</a> <a href='http://bhardwajrish.blogspot.com/'>blog</a><br/>"*/
+      "' work: data and analytics, cosmetics<br/> ^100" +
+      "' place: vaud, switzerland<br/> ^100" +
+      "' education: kedge, cbs<br/> ^100" +
+      "' languages: french, english, spanish, portuguese<br/> ^100"
     ],
     showCursor: true,
     cursorChar: '_',

@@ -45,49 +45,9 @@
     {% endblock %}
 </head>
 <body>
-        <!--NavBar-->
-    <header class="site-header" role="banner">
-        <nav class="nav_bar_lg d-flex justify-space-between" role="navigation">
-            <div class="desktop_nav_menu">
-                <a class="nav_li" href="/">Home</a>
-                <a class="nav_li" href="/resume" target="_blank">Resume</a>
-                <a class="nav_li_projects" href="/projects">Projects</a>
-                <a class="nav_li" href="/tech">Tech</a>
-                <a class="nav_li" href="/books">Books</a>
-            </div>
-            <div class="m-nav-toggle-container">
-                <button class="navbar-toggler" type="button" role="button" aria-controls="navbarToggle"
-                    aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
-                            width="24" height="24">
-                            <path fill-rule="evenodd"
-                                d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z">
-                            </path>
-                        </svg></span>
-                </button>
-            </div>
-            <div class="m-nav-toggler-close">
-                <button class="navbar-toggler-close" type="button" role="button">
-                    x
-                </button>
-            </div>
-        </nav>
-    </header>
-
-    <section class="mobile_nav_menu">
-        <div class="nav_items">
-            <a class="m_nav_link" href="/">Home</a>
-            <a class="m_nav_link" href="/resume">Resume</a>
-            <a class="m_nav_link" href="/projects">Projects</a>
-            <a class="m_nav_link" href="/tech">Tech</a>
-            <a class="m_nav_link" href="/books">Books</a>
-        </div>
-    </section>
 
 {% block body %}
 {% endblock %}
-
-<script src="/static/js/base.js"></script>
 
 </body>
 </html>
