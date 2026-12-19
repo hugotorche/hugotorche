@@ -1,55 +1,47 @@
 {% extends "base.html" %}
 
 {% block head %}
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600&display=swap">
 <link type="text/css" rel="stylesheet" href="{{ url_for('static', filename = 'css/home.css') }}">
-<script type="text/javascript" src="{{ url_for('static', filename = 'js/home.js') }}"></script>
+<script defer src="{{ url_for('static', filename = 'js/home.js') }}"></script>
 {% endblock %}
 
 {% block body %}
+<div class="field">
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 6 L27 26 H5 Z"/></svg></button>
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="7"/><circle class="dot" cx="16" cy="16" r="1.5"/></svg></button>
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 7 V25 M7 16 H25"/></svg></button>
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="8" y="8" width="16" height="16"/></svg></button>
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M7 21 Q16 6 25 21"/></svg></button>
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 5 L27 16 L16 27 L5 16 Z"/></svg></button>
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="6"/><path d="M16 5 V10 M16 22 V27 M5 16 H10 M22 16 H27"/></svg></button>
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 20 L16 9 L23 20"/></svg></button>
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 12 H24 M8 20 H24"/></svg></button>
+    <button class="glyph" type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 23 L23 9 M14 9 H23 V18"/></svg></button>
+</div>
+
 <div class="vitrine">
-    <div class="hero">
-        <section id="terminal" class="wrapper">
-            <div id="terminal-container">
-                <div class="terminal">
-                    <div class="window-title">
-                        <div class="win-buttons">
-                            <a id="close" class="button" href="#"></a>
-                            <a id="min" class="button" href="#"></a>
-                            <a id="max" class="button" href="#"></a>
-                        </div>
-                        <span class="title">profile</span>
-                    </div>
-                    <div class="message">
-                        <span class='prompt'><span class='sub'>Sub</span><span class="macro"> profile()</span>
-                        <span class="typed"></span>
-                        <form><span class="sub">End Sub</span>&nbsp;<input type="text" name="response"/></form>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <div class="wrapper">
-            <div class="top-text">
-                <p class="text-title desktop-view">Hugo</p>
-                <p class="text-title desktop-view">Torché</p>
-                <p class="text-title mobile-view">Hugo Torché</p>
-                <div class="social-icons">
-                    <a target="_blank" href="https://github.com/hugotorche">
-                        <img class="title-logo" src="{{ url_for('static', filename='images/github.svg') }}" alt="GitHub">
-                    </a>
-                    <a target="_blank" href="https://www.linkedin.com/in/hugotorche">
-                        <img class="title-logo" src="{{ url_for('static', filename='images/linkedin.svg') }}" alt="LinkedIn">
-                    </a>
-                    <a target="_blank" href="https://www.instagram.com/hugotorche/">
-                        <img class="title-logo" src="{{ url_for('static', filename='images/instagram.svg') }}" alt="Instagram">
-                    </a>
-                    <a href="mailto:hugotorche1@gmail.com">
-                        <img class="title-logo" src="{{ url_for('static', filename='images/email.svg') }}" alt="Email">
-                    </a>
-                </div>
+    <header class="identity">
+        <div class="who">
+            <p class="text-title">Hugo</p>
+            <p class="text-title">Torché</p>
+            <div class="social-icons">
+                <a target="_blank" rel="noopener" href="https://github.com/hugotorche">
+                    <img class="title-logo" src="{{ url_for('static', filename='images/github.svg') }}" alt="GitHub">
+                </a>
+                <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/hugotorche">
+                    <img class="title-logo" src="{{ url_for('static', filename='images/linkedin.svg') }}" alt="LinkedIn">
+                </a>
+                <a target="_blank" rel="noopener" href="https://www.instagram.com/hugotorche/">
+                    <img class="title-logo" src="{{ url_for('static', filename='images/instagram.svg') }}" alt="Instagram">
+                </a>
+                <a href="mailto:hugotorche1@gmail.com">
+                    <img class="title-logo" src="{{ url_for('static', filename='images/email.svg') }}" alt="Email">
+                </a>
             </div>
         </div>
-    </div>
+        <p class="typed-lines"><span class="typed"></span></p>
+    </header>
+
     <div class="links">
         {% for link in links %}
         <article class="project-card">

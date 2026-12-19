@@ -31,6 +31,13 @@ LINKS = [
         'image': 'images/cards/rails-veast.jpg',
         'focus': 'center 46%',
     },
+    {
+        'name': 'GO-DCG',
+        'short': 'Past papers for the French accounting diploma, from 2008 to 2026.',
+        'href': 'https://go-dcg.fly.dev',
+        'image': 'images/cards/go-dcg.jpg',
+        'focus': 'center 40%',
+    },
 ]
 
 
