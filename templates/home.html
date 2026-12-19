@@ -42,10 +42,15 @@
                 </span>
             </button>
             <div class="project-reveal">
-                <button class="project-close" type="button" aria-label="Close">×</button>
+                <button class="project-close" type="button" aria-label="Close">
+                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5 L11.5 11.5 M11.5 4.5 L4.5 11.5"/></svg>
+                </button>
                 <span class="project-name">{{ link.name }}</span>
                 <p class="project-short">{{ link.short }}</p>
-                <a class="project-go" href="{{ link.href }}" target="_blank" rel="noopener">Open</a>
+                <a class="project-go" href="{{ link.href }}" target="_blank" rel="noopener">
+                    Open
+                    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H12 M8.5 4.5 L12 8 L8.5 11.5"/></svg>
+                </a>
             </div>
         </article>
         {% endfor %}

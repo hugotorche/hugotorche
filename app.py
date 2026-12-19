@@ -12,28 +12,28 @@ except Exception:
 LINKS = [
     {
         'name': 'Log Pose',
-        'short': 'A map of the places lived along the way.',
+        'short': 'A watercolor map of the places lived along the way. The route, the stops, and how long the journey has been sit beside it.',
         'href': 'https://log-pose.fly.dev',
         'image': 'images/cards/log-pose.jpg',
         'focus': 'center 42%',
     },
     {
         'name': 'Radikan',
-        'short': 'The most common kanji radicals, by level.',
+        'short': 'The kanji radicals you meet most often, grouped by level. Open one, and you get the words it shows up in.',
         'href': 'https://radikan.com',
         'image': 'images/cards/radikan.jpg',
         'focus': 'center 22%',
     },
     {
         'name': 'Rails Veast',
-        'short': 'A small Rails app for keeping points on a map.',
+        'short': 'A small Rails app for keeping points on a map. Sign in, drop a place, and find it again later.',
         'href': 'https://rails-veast.fly.dev',
         'image': 'images/cards/rails-veast.jpg',
         'focus': 'center 46%',
     },
     {
         'name': 'GO-DCG',
-        'short': 'Past papers for the French accounting diploma, from 2008 to 2026.',
+        'short': 'Past papers for the French accounting diploma, from 2008 to 2026. Each subject is split by theme, so one idea can be revised across the years.',
         'href': 'https://go-dcg.fly.dev',
         'image': 'images/cards/go-dcg.jpg',
         'focus': 'center 40%',
