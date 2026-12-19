@@ -110,6 +110,10 @@ body {
   white-space: nowrap;
 }
 
+.text-title .given {
+  color: rgba(0, 0, 0, 0.72);
+}
+
 .bio {
   margin: 0;
   flex: 1 1 auto;
@@ -314,6 +318,13 @@ body {
   stroke-linecap: round;
   stroke-linejoin: round;
   transition: transform 0.2s ease;
+}
+
+a.project-go,
+a.project-go:hover,
+a.project-go:focus,
+a.project-go:focus-visible {
+  text-decoration: none;
 }
 
 .project-go:hover,
