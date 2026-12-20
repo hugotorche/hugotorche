@@ -33,11 +33,11 @@ LINKS = [
         'focus': 'center',
     },
     {
-        'name': 'GO-DCG',
+        'name': 'Go DCG',
         'short': 'Past papers for the French accounting diploma, from 2008 to 2026. Each subject is split by theme, so one idea can be revised across the years. All thirteen units, on the chapters the exam keeps coming back to.',
         'href': 'https://go-dcg.fly.dev',
         'image': 'images/cards/go-dcg.jpg',
-        'focus': 'center top',
+        'focus': 'center',
     },
 ]
 
