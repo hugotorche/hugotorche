@@ -31,3 +31,10 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 - **Status:** shipped
 - **Shipped:** each summary is four lines. Log Pose is framed on Europe. Go DCG shows the whole table. The sentence beside the name introduces the vitrine.
 - **Limits:** no scroll at 1440×900 or 1280×800. Photos stay 188px.
+
+### Europe and the emblem
+
+- **Date:** 2026-12-20
+- **Status:** shipped
+- **Shipped:** the Log Pose photo is the Europe map. The Rails Veast photo is the emblem, centered, medium, on white.
+- **Limits:** photos stay 188px. No scroll at 1440×900 or 1280×800.

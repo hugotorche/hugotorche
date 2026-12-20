@@ -15,7 +15,7 @@ LINKS = [
         'short': 'A watercolor map of the places lived along the way. The route and the stops sit beside it. Five countries and ten years so far, and the next point still ahead. The journey stays open.',
         'href': 'https://log-pose.fly.dev',
         'image': 'images/cards/log-pose.jpg',
-        'focus': '17% center',
+        'focus': 'center',
     },
     {
         'name': 'Radikan',
@@ -30,7 +30,7 @@ LINKS = [
         'short': 'A small Rails app for keeping points on a map. Sign in, drop a place, and find it again later. Ruby on Rails, and a point for every place you mean to come back to.',
         'href': 'https://rails-veast.fly.dev',
         'image': 'images/cards/rails-veast.jpg',
-        'focus': 'left center',
+        'focus': 'center',
     },
     {
         'name': 'Go DCG',
