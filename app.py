@@ -12,14 +12,14 @@ except Exception:
 LINKS = [
     {
         'name': 'Log Pose',
-        'short': 'A watercolor map of the places lived along the way. The route, the stops, and how long the journey has been sit beside it. Five countries and ten years so far, and the next point still ahead.',
+        'short': 'A watercolor map of the places lived along the way. The route and the stops sit beside it. Five countries and ten years so far, and the next point still ahead. The journey stays open.',
         'href': 'https://log-pose.fly.dev',
         'image': 'images/cards/log-pose.jpg',
-        'focus': 'center',
+        'focus': '17% center',
     },
     {
         'name': 'Radikan',
-        'short': 'The kanji radicals you meet most often, grouped by level. Open one, and you get the words it shows up in. N5 through N1, each radical with a reading and a short sense.',
+        'short': 'The kanji radicals you meet most often, grouped by level. Open one, and you get the words it shows up in. N5 through N1, each with a reading and a short sense.',
         'href': 'https://radikan.com',
         'image': 'images/cards/radikan.png',
         'focus': 'center',
@@ -34,14 +34,15 @@ LINKS = [
     },
     {
         'name': 'Go DCG',
-        'short': 'Past papers for the French accounting diploma, from 2008 to 2026. Each subject is split by theme, so one idea can be revised across the years. All thirteen units, on the chapters the exam keeps coming back to.',
+        'short': 'Past papers for the French accounting diploma, from 2008 to 2026. Each subject is split by theme, so one idea can be revised across the years. All thirteen units.',
         'href': 'https://go-dcg.fly.dev',
         'image': 'images/cards/go-dcg.jpg',
         'focus': 'center',
+        'fit': 'contain',
     },
     {
         'name': 'Glassdoor Review',
-        'short': 'Employee reviews of six Danish companies, from a semester at Copenhagen Business School. The words point to the company. They do not point to the star rating. Lego, Novo Nordisk, and Maersk come out ahead.',
+        'short': 'Employee reviews of six Danish companies, from a semester in Copenhagen. The words name the company, not the star rating. Lego, Novo Nordisk, and Maersk come out ahead.',
         'href': 'https://hugotorche.github.io/copenhagenbs-projects/',
         'image': 'images/cards/glassdoor.jpg',
         'focus': 'center',

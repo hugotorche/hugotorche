@@ -24,3 +24,10 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 - **Status:** shipped
 - **Shipped:** the card is named Glassdoor Review. The photo is the pie chart alone.
 - **Limits:** the blurb is unchanged. Photos stay 188px. The grid stays three across.
+
+### Four-line cards
+
+- **Date:** 2026-12-20
+- **Status:** shipped
+- **Shipped:** each summary is four lines. Log Pose is framed on Europe. Go DCG shows the whole table. The sentence beside the name introduces the vitrine.
+- **Limits:** no scroll at 1440×900 or 1280×800. Photos stay 188px.

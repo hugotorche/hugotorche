@@ -9,7 +9,7 @@ Dated 2026-12-20.
 
 ## Not now
 
-Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine.
+Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine. A live Glassdoor or Indeed feed: no public reviews API, and both terms forbid scraping.
 
 ## Shipped
 
