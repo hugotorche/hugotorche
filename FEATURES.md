@@ -10,3 +10,10 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 - **Status:** shipped
 - **Shipped:** a fifth card, Glassdoor, linking to the Copenhagen Pages site. The sentence beside the name says five projects. The photo is the page title on the paper background. Card photos are 164px tall so the five cards fit a 13-inch window.
 - **Limits:** a sixth card is not on the page.
+
+### Three cards a row
+
+- **Date:** 2026-12-20
+- **Status:** shipped
+- **Shipped:** the grid is three cards across. The Glassdoor photo is the KNIME dashboard. Photos are 188px tall so the open summary still sits above the button.
+- **Limits:** no scroll at 1440×900 or 1280×800. A sixth card is not on the page.

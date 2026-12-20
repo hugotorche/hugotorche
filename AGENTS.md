@@ -4,7 +4,7 @@ Read this file, `BACKLOG.md`, and `FEATURES.md` at the start of a session. The v
 
 ## What it is
 
-A Flask page. Four, then five, project cards on a white room. Hugo Torché stays one line. The sentence beside the name types itself and stays on one line. Cards lift on hover. A click opens the summary. Open is a pill. Close is a fine circle. The tests that matter are the 13-inch Mac window, at 1440×900 and at 1280×800. The page does not scroll there.
+A Flask page. Five project cards on a white room, three on a row. Hugo Torché stays one line. The sentence beside the name types itself and stays on one line. Cards lift on hover. A click opens the summary. Open is a pill. Close is a fine circle. The tests that matter are the 13-inch Mac window, at 1440×900 and at 1280×800. The page does not scroll there.
 
 ## Stack
 

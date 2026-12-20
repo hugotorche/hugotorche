@@ -30,7 +30,7 @@ LINKS = [
         'short': 'A small Rails app for keeping points on a map. Sign in, drop a place, and find it again later. Ruby on Rails, and a point for every place you mean to come back to.',
         'href': 'https://rails-veast.fly.dev',
         'image': 'images/cards/rails-veast.jpg',
-        'focus': 'center',
+        'focus': 'left center',
     },
     {
         'name': 'Go DCG',
@@ -44,7 +44,7 @@ LINKS = [
         'short': 'Employee reviews of six Danish companies, from a semester at Copenhagen Business School. The words point to the company. They do not point to the star rating. Lego, Novo Nordisk, and Maersk come out ahead.',
         'href': 'https://hugotorche.github.io/copenhagenbs-projects/',
         'image': 'images/cards/glassdoor.jpg',
-        'focus': 'center',
+        'focus': 'center top',
     },
 ]
 
