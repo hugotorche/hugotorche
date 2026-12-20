@@ -21,8 +21,9 @@ LINKS = [
         'name': 'Radikan',
         'short': 'The kanji radicals you meet most often, grouped by level. Open one, and you get the words it shows up in. N5 through N1, each radical with a reading and a short sense.',
         'href': 'https://radikan.com',
-        'image': 'images/cards/radikan.jpg',
+        'image': 'images/cards/radikan.png',
         'focus': 'center',
+        'fit': 'contain',
     },
     {
         'name': 'Rails Veast',
