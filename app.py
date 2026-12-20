@@ -27,9 +27,9 @@ LINKS = [
     },
     {
         'name': 'Ruby Red',
-        'short': 'A small Rails app for keeping points on a map. Sign in, drop a place, and find it again later. Ruby on Rails, and a point for every place you mean to come back to.',
+        'short': 'A few places in one small town, the ones you would send a friend. A note and a pin. For where people turn over and a good spot is hard to find.',
         'href': 'https://ruby-red.fly.dev',
-        'image': 'images/cards/ruby-red.jpg',
+        'image': 'images/cards/ruby-red-town.png',
         'focus': 'center',
     },
     {
