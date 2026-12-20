@@ -52,3 +52,10 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 - **Status:** shipped
 - **Shipped:** the third card is named Ruby Red. The photo and the summary stay as they were.
 - **Limits:** the photo file stays `images/cards/rails-veast.jpg`. The summary stays four lines.
+
+### Ruby emblem
+
+- **Date:** 2026-12-20
+- **Status:** shipped
+- **Shipped:** the Ruby Red card shows the ruby emblem and links to https://ruby-red.fly.dev. The summary stays four lines.
+- **Limits:** the photo file is `images/cards/ruby-red.jpg`. Photos stay 188px. No scroll at 1440×900 or 1280×800.

@@ -15,4 +15,4 @@ Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine. A liv
 
 **Glassdoor Review.** The card uses that name. The photo is the pie chart.
 
-**Europe and the emblem.** Log Pose shows the Europe map. The Ruby Red card shows the emblem, centered, on white. The file stays `images/cards/rails-veast.jpg`.
+**Europe and the emblem.** Log Pose shows the Europe map. The Ruby Red card shows the ruby emblem, centered, on white. The file is `images/cards/ruby-red.jpg`.
