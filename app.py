@@ -39,6 +39,13 @@ LINKS = [
         'image': 'images/cards/go-dcg.jpg',
         'focus': 'center',
     },
+    {
+        'name': 'Glassdoor',
+        'short': 'Employee reviews of six Danish companies, from a semester at Copenhagen Business School. The words point to the company. They do not point to the star rating. Lego, Novo Nordisk, and Maersk come out ahead.',
+        'href': 'https://hugotorche.github.io/copenhagenbs-projects/',
+        'image': 'images/cards/glassdoor.jpg',
+        'focus': 'center',
+    },
 ]
 
 

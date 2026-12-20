@@ -1,0 +1,12 @@
+# Hugotorche — backlog
+
+Dated 2026-12-20.
+
+## Next
+
+1. A second archive card, the luxury-brand storytelling page, only after that page exists. Keep the 13-inch window free of scroll. Shrink the photos a little if the sixth card asks for it.
+2. `hugotorche.com` when Hugo buys it. The apex is this page. `log-pose.hugotorche.com` is Log Pose. Radikan stays on radikan.com.
+
+## Not now
+
+Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine.

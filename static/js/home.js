@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
   var el = document.querySelector(".typed");
-  var text = "four projects on this page · a watercolor map, kanji radicals, rails, and past papers";
+  var text = "five projects on this page · a map, kanji, rails, past papers, and reviews";
   var cursor = document.createElement("span");
   cursor.className = "typed-cursor";
   cursor.setAttribute("aria-hidden", "true");

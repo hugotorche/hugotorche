@@ -207,7 +207,7 @@ body {
   display: block;
   width: 100%;
   flex: none;
-  height: 176px;
+  height: 164px;
   min-height: 0;
   object-fit: cover;
   background: var(--seal-soft);
