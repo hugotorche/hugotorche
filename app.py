@@ -26,7 +26,7 @@ LINKS = [
         'fit': 'contain',
     },
     {
-        'name': 'Rails Veast',
+        'name': 'Locale',
         'short': 'A small Rails app for keeping points on a map. Sign in, drop a place, and find it again later. Ruby on Rails, and a point for every place you mean to come back to.',
         'href': 'https://rails-veast.fly.dev',
         'image': 'images/cards/rails-veast.jpg',
