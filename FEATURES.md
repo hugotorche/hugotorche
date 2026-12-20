@@ -17,3 +17,10 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 - **Status:** shipped
 - **Shipped:** the grid is three cards across. The Glassdoor photo is the KNIME dashboard. Photos are 188px tall so the open summary still sits above the button.
 - **Limits:** no scroll at 1440×900 or 1280×800. A sixth card is not on the page.
+
+### Glassdoor Review
+
+- **Date:** 2026-12-20
+- **Status:** shipped
+- **Shipped:** the card is named Glassdoor Review. The photo is the pie chart alone.
+- **Limits:** the blurb is unchanged. Photos stay 188px. The grid stays three across.

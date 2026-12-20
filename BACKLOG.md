@@ -10,3 +10,7 @@ Dated 2026-12-20.
 ## Not now
 
 Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine.
+
+## Shipped
+
+**Glassdoor Review.** The card uses that name. The photo is the pie chart.
