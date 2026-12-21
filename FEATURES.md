@@ -8,6 +8,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-20
 - **Status:** shipped
+- **Commit:** `3de8c70`
 - **Shipped:** a fifth card, Glassdoor, linking to the Copenhagen Pages site. The sentence beside the name says five projects. The photo is the page title on the paper background. Card photos are 164px tall so the five cards fit a 13-inch window.
 - **Limits:** a sixth card is not on the page.
 
@@ -15,6 +16,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-20
 - **Status:** shipped
+- **Commit:** `92fdc1f`
 - **Shipped:** the grid is three cards across. The Glassdoor photo is the KNIME dashboard. Photos are 188px tall so the open summary still sits above the button.
 - **Limits:** no scroll at 1440×900 or 1280×800. A sixth card is not on the page.
 
@@ -22,6 +24,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-20
 - **Status:** shipped
+- **Commit:** `897c89f`
 - **Shipped:** the card is named Glassdoor Review. The photo is the pie chart alone.
 - **Limits:** the blurb is unchanged. Photos stay 188px. The grid stays three across.
 
@@ -29,6 +32,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-20
 - **Status:** shipped
+- **Commit:** `c45dec9`
 - **Shipped:** each summary is four lines. Log Pose is framed on Europe. Go DCG shows the whole table. The sentence beside the name introduces the vitrine.
 - **Limits:** no scroll at 1440×900 or 1280×800. Photos stay 188px.
 
@@ -36,6 +40,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-20
 - **Status:** shipped
+- **Commit:** `4d13983`
 - **Shipped:** the Log Pose photo is the Europe map. The Rails Veast photo is the emblem, centered, medium, on white.
 - **Limits:** photos stay 188px. No scroll at 1440×900 or 1280×800.
 
@@ -43,6 +48,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-20
 - **Status:** shipped
+- **Commit:** `da94abc`
 - **Shipped:** the third card is named Locale. The photo and the summary stay as they were.
 - **Limits:** the photo file stays `images/cards/rails-veast.jpg`. The summary stays four lines.
 
@@ -50,6 +56,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-20
 - **Status:** shipped
+- **Commit:** `add63d1`
 - **Shipped:** the third card is named Ruby Red. The photo and the summary stay as they were.
 - **Limits:** the photo file stays `images/cards/rails-veast.jpg`. The summary stays four lines.
 
@@ -57,6 +64,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-20
 - **Status:** shipped
+- **Commit:** `475bc62`
 - **Shipped:** the Ruby Red card shows the ruby emblem and links to https://ruby-red.fly.dev. The summary stays four lines.
 - **Limits:** the photo file is `images/cards/ruby-red.jpg`. Photos stay 188px. No scroll at 1440×900 or 1280×800.
 
@@ -64,6 +72,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-21
 - **Status:** shipped
+- **Commit:** `0476e86`
 - **Shipped:** the Ruby Red card shows Morges, three places, and ruby pins. The summary stays within four lines and says a small town, not a Rails map.
 - **Limits:** the photo file is `images/cards/ruby-red-town.png`. Photos stay 188px. No scroll at 1440×900 or 1280×800.
 
@@ -71,5 +80,6 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-21
 - **Status:** shipped
+- **Commit:** `7f9a879`
 - **Shipped:** the Ruby Red card shows Zurich. The second card is named Radi Kan, so the three names on the first row are two words each.
 - **Limits:** the photo file is `images/cards/ruby-red-zurich.png`. Photos stay 188px. The summary stays within four lines. No scroll at 1440×900 or 1280×800.
