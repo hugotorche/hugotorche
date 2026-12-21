@@ -16,7 +16,8 @@ Flask, Jinja, Bootstrap 4, jQuery, Inter. `fly.toml` app is `hugotorche`, region
 - The Log Pose column width. That lives in the log-pose repo and stays 280px on a desktop.
 - The Fly app `go-dcg`. Do not wake it to take a card photo. Use the local copy.
 - The `ruby-red` repo CI, unless Hugo asks.
-- The Ruby Red card photo is the small-town frame, `images/cards/ruby-red-town.png`. The summary stays within four lines.
+- The Ruby Red card photo is Zurich, `images/cards/ruby-red-zurich.png`. The summary stays within four lines.
+- The second card is named Radi Kan. The product and the site stay Radikan.
 - Raw review text from the Copenhagen archive. The Glassdoor Review card links to the Pages site. Its photo is the pie chart.
 
 Nothing ships without Hugo’s agreement. A shipped change updates `FEATURES.md` and `BACKLOG.md` in the same commit.

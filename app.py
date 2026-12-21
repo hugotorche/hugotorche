@@ -18,7 +18,7 @@ LINKS = [
         'focus': 'center',
     },
     {
-        'name': 'Radikan',
+        'name': 'Radi Kan',
         'short': 'The kanji radicals you meet most often, grouped by level. Open one, and you get the words it shows up in. N5 through N1, each with a reading and a short sense.',
         'href': 'https://radikan.com',
         'image': 'images/cards/radikan.png',
@@ -29,7 +29,7 @@ LINKS = [
         'name': 'Ruby Red',
         'short': 'A few places in one small town, the ones you would send a friend. A note and a pin. For where people turn over and a good spot is hard to find.',
         'href': 'https://ruby-red.fly.dev',
-        'image': 'images/cards/ruby-red-town.png',
+        'image': 'images/cards/ruby-red-zurich.png',
         'focus': 'center',
     },
     {

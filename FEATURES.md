@@ -66,3 +66,10 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 - **Status:** shipped
 - **Shipped:** the Ruby Red card shows Morges, three places, and ruby pins. The summary stays within four lines and says a small town, not a Rails map.
 - **Limits:** the photo file is `images/cards/ruby-red-town.png`. Photos stay 188px. No scroll at 1440×900 or 1280×800.
+
+### Zurich card
+
+- **Date:** 2026-12-21
+- **Status:** shipped
+- **Shipped:** the Ruby Red card shows Zurich. The second card is named Radi Kan, so the three names on the first row are two words each.
+- **Limits:** the photo file is `images/cards/ruby-red-zurich.png`. Photos stay 188px. The summary stays within four lines. No scroll at 1440×900 or 1280×800.
