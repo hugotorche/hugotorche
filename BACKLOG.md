@@ -13,6 +13,8 @@ Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine. A liv
 
 ## Shipped
 
+**Natale Denmark origins.** The Natale card photo is the Denmark origins chart. Traditional and modern, 1985 to 2025, with the country named.
+
 **Natale origins, with the country.** The Natale card photo is the Switzerland origins chart. Traditional and modern, 2000 to 2025, with the country named.
 
 **Natale name card.** The Natale card photo is Laura and Sofia, the leading Swiss girls’ names in 2000 and 2025.
