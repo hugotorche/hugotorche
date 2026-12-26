@@ -13,6 +13,8 @@ Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine. A liv
 
 ## Shipped
 
+**Natale origins photo.** The Natale card photo is the Switzerland origins chart.
+
 **Natale chart photo.** The Natale card photo is a Swiss name chart, with no ranking.
 
 **Natale names photo.** The Natale card photo is the names ranking and one name’s line.
