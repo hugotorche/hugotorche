@@ -1,10 +1,10 @@
 # Hugotorche — backlog
 
-Dated 2026-12-21.
+Dated 2026-12-26.
 
 ## Next
 
-1. A second archive card, the luxury-brand storytelling page, only after that page exists. The grid stays three cards across. Keep the 13-inch window free of scroll. Shrink the photos a little if the sixth card asks for it.
+1. A second archive card, the luxury-brand storytelling page, only after that page exists. The grid stays three cards across. Keep the 13-inch window free of scroll. Shrink the photos a little if a seventh card asks for it.
 2. `hugotorche.com` when Hugo buys it. The apex is this page. `log-pose.hugotorche.com` is Log Pose. Radikan stays on radikan.com.
 
 ## Not now
@@ -12,6 +12,8 @@ Dated 2026-12-21.
 Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine. A live Glassdoor or Indeed feed: no public reviews API, and both terms forbid scraping.
 
 ## Shipped
+
+**Natale, and Radikan.** The sixth card is Natale. The photo is the wordmark and the Europe map. The second card is named Radikan.
 
 **Glassdoor Review.** The card uses that name. The photo is the pie chart.
 

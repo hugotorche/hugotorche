@@ -4,7 +4,7 @@ Read this file, `BACKLOG.md`, and `FEATURES.md` at the start of a session. The v
 
 ## What it is
 
-A Flask page. Five project cards on a white room, three on a row. Hugo Torché stays one line. The sentence beside the name types itself and stays on one line. Cards lift on hover. A click opens a summary of four lines. Open is a pill. Close is a fine circle. The tests that matter are the 13-inch Mac window, at 1440×900 and at 1280×800. The page does not scroll there.
+A Flask page. Six project cards on a white room, three on a row. Hugo Torché stays one line. The sentence beside the name types itself and stays on one line. Cards lift on hover. A click opens a summary of four lines. Open is a pill. Close is a fine circle. The tests that matter are the 13-inch Mac window, at 1440×900 and at 1280×800. The page does not scroll there.
 
 ## Stack
 
@@ -17,7 +17,7 @@ Flask, Jinja, Bootstrap 4, jQuery, Inter. `fly.toml` app is `hugotorche`, region
 - The Fly app `go-dcg`. Do not wake it to take a card photo. Use the local copy.
 - The `ruby-red` repo CI, unless Hugo asks.
 - The Ruby Red card photo is Zurich, `images/cards/ruby-red-zurich.png`. The summary stays within four lines.
-- The second card is named Radi Kan. The product and the site stay Radikan.
+- The second card is named Radikan. The product and the site stay Radikan.
 - Raw review text from the Copenhagen archive. The Glassdoor Review card links to the Pages site. Its photo is the pie chart.
 
 Nothing ships without Hugo’s agreement. A shipped change updates `FEATURES.md` and `BACKLOG.md` in the same commit.

@@ -18,7 +18,7 @@ LINKS = [
         'focus': 'center',
     },
     {
-        'name': 'Radi Kan',
+        'name': 'Radikan',
         'short': 'The kanji radicals you meet most often, grouped by level. Open one, and you get the words it shows up in. N5 through N1, each with a reading and a short sense.',
         'href': 'https://radikan.com',
         'image': 'images/cards/radikan.png',
@@ -46,6 +46,13 @@ LINKS = [
         'href': 'https://hugotorche.github.io/copenhagenbs-projects/',
         'image': 'images/cards/glassdoor.jpg',
         'focus': 'center',
+    },
+    {
+        'name': 'Natale',
+        'short': 'How the names given at birth change, one country at a time. A map, a ranking, and the mix of the stock. Twenty-nine registers, from France in 1900 to the United States in 1880.',
+        'href': 'https://hugotorche.github.io/natale/',
+        'image': 'images/cards/natale.png',
+        'focus': 'center top',
     },
 ]
 

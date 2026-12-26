@@ -4,6 +4,14 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 ## Shipped
 
+### Natale, and Radikan
+
+- **Date:** 2026-12-26
+- **Status:** shipped
+- **Commit:** pending
+- **Shipped:** a sixth card, Natale, linking to the GitHub Pages site. The photo is the wordmark and the Europe map. The second card is named Radikan. Photos stay 188px. The grid stays three across.
+- **Limits:** the page does not scroll at 1440×900 or 1280×800. The typed sentence does not count the cards.
+
 ### Glassdoor card
 
 - **Date:** 2026-12-20
