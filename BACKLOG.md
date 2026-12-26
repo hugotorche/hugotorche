@@ -13,6 +13,8 @@ Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine. A liv
 
 ## Shipped
 
+**Natale names photo.** The Natale card photo is the names ranking and one name’s line.
+
 **Natale, and Radikan.** The sixth card is Natale. The photo is the wordmark and the Europe map. The second card is named Radikan.
 
 **Glassdoor Review.** The card uses that name. The photo is the pie chart.

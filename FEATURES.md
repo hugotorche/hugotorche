@@ -4,6 +4,14 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 ## Shipped
 
+### Natale names photo
+
+- **Date:** 2026-12-26
+- **Status:** shipped
+- **Commit:** `pending`
+- **Shipped:** The Natale card photo is the names ranking and one name’s line. The field stays dark. Photos stay 188px. The grid stays three across. Radikan stays the second card.
+- **Limits:** the page does not scroll at 1440×900 or 1280×800.
+
 ### Natale, and Radikan
 
 - **Date:** 2026-12-26

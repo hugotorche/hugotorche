@@ -52,7 +52,7 @@ LINKS = [
         'short': 'How the names given at birth change, one country at a time. A map, a ranking, and the mix of the stock. Twenty-nine registers, from France in 1900 to the United States in 1880.',
         'href': 'https://hugotorche.github.io/natale/',
         'image': 'images/cards/natale.png',
-        'focus': 'center top',
+        'focus': 'center',
     },
 ]
 

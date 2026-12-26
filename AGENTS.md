@@ -18,6 +18,7 @@ Flask, Jinja, Bootstrap 4, jQuery, Inter. `fly.toml` app is `hugotorche`, region
 - The `ruby-red` repo CI, unless Hugo asks.
 - The Ruby Red card photo is Zurich, `images/cards/ruby-red-zurich.png`. The summary stays within four lines.
 - The second card is named Radikan. The product and the site stay Radikan.
+- The Natale card photo is the names ranking and one name line, `images/cards/natale.png`.
 - Raw review text from the Copenhagen archive. The Glassdoor Review card links to the Pages site. Its photo is the pie chart.
 
 Nothing ships without Hugo’s agreement. A shipped change updates `FEATURES.md` and `BACKLOG.md` in the same commit.
