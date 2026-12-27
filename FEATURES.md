@@ -8,7 +8,7 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 - **Date:** 2026-12-27
 - **Status:** shipped
-- **Commit:** `pending`
+- **Commit:** `6e0c387`
 - **Shipped:** The Natale card photo is the Denmark chart screenshot. Traditional local, modern local, and Arabic, 1985 to 2025, top 50, with the country named. Photos stay 188px. The grid stays three across. Radikan stays the second card.
 - **Limits:** the page does not scroll at 1440×900 or 1280×800.
 
