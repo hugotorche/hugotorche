@@ -53,6 +53,7 @@ LINKS = [
         'href': 'https://hugotorche.github.io/natale/',
         'image': 'images/cards/natale.png',
         'focus': 'center',
+        'frame': True,
     },
 ]
 

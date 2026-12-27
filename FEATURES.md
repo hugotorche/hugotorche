@@ -4,6 +4,14 @@ The log starts here. The vitrine built before this date is not rewritten as vers
 
 ## Shipped
 
+### Natale chart inset
+
+- **Date:** 2026-12-27
+- **Status:** shipped
+- **Commit:** `pending`
+- **Shipped:** The Denmark screenshot sits inset on `#0f1411`. The title, the years, and the figures stay inside the card. Photos stay 188px. The grid stays three across. Radikan stays the second card.
+- **Limits:** the page does not scroll at 1440×900 or 1280×800.
+
 ### Natale Denmark screenshot
 
 - **Date:** 2026-12-27

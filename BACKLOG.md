@@ -13,6 +13,8 @@ Polar for Radikan. The Log Pose phone layout. Waking the `go-dcg` machine. A liv
 
 ## Shipped
 
+**Natale chart inset.** The Denmark screenshot sits inset on the dark field, so the title, the years, and the figures stay inside the card.
+
 **Natale Denmark screenshot.** The Natale card photo is the Denmark chart screenshot. Traditional local, modern local, and Arabic, 1985 to 2025, top 50, with the country named.
 
 **Natale Denmark origins.** The Natale card photo is the Denmark origins chart. Traditional and modern, 1985 to 2025, with the country named.

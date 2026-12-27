@@ -38,7 +38,7 @@
         {% for link in links %}
         <article class="project-card">
             <button class="project-hit" type="button" aria-expanded="false">
-                <img src="{{ url_for('static', filename=link.image) }}" alt="" style="object-position: {{ link.focus }};{% if link.fit %} object-fit: {{ link.fit }}; background: #fff;{% endif %}">
+                <img class="{% if link.frame %}is-framed{% endif %}" src="{{ url_for('static', filename=link.image) }}" alt="" style="object-position: {{ link.focus }};{% if link.fit %} object-fit: {{ link.fit }}; background: #fff;{% endif %}">
                 <span class="project-face">
                     <span class="project-name">{{ link.name }}</span>
                 </span>

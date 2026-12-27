@@ -214,7 +214,15 @@ body {
   transition: transform 0.5s ease;
 }
 
+.project-hit img.is-framed {
+  box-sizing: border-box;
+  object-fit: contain;
+  padding: 14px 16px;
+  background: #0f1411;
+}
+
 .project-card:hover .project-hit img { transform: scale(1.035); }
+.project-card:hover .project-hit img.is-framed { transform: none; }
 
 .project-face {
   display: flex;
